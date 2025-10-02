@@ -1,0 +1,147 @@
+/* ===== ESTILOS GENERALES ===== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+/* ===== ESTILOS PARA LISTA DE CANCIONES ===== */
+.tabla-canciones {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.tabla-canciones th,
+.tabla-canciones td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+.tabla-canciones th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+    color: #333;
+}
+
+.tabla-canciones tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+.tabla-canciones tr:hover {
+    background-color: #e9ecef;
+}
+
+.detalle-link {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.detalle-link:hover {
+    text-decoration: none;
+    background-color: #007bff;
+    color: white;
+}
+
+/* ===== ESTILOS PARA DETALLE DE CANCIÓN ===== */
+.detalle-container {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.campo {
+    margin-bottom: 15px;
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    align-items: center;
+}
+
+.campo:last-child {
+    border-bottom: none;
+}
+
+.etiqueta {
+    font-weight: bold;
+    color: #333;
+    width: 150px;
+    flex-shrink: 0;
+}
+
+.valor {
+    color: #666;
+    flex-grow: 1;
+}
+
+.volver-link {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+    text-align: center;
+}
+
+.volver-link:hover {
+    background-color: #0056b3;
+    text-decoration: none;
+    color: white;
+}
+
+/* ===== ESTILOS PARA TÍTULOS ===== */
+.titulo-principal {
+    color: #333;
+    text-align: center;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 10px;
+}
+
+/* ===== ESTILOS RESPONSIVOS ===== */
+@media (max-width: 768px) {
+    body {
+        margin: 10px;
+    }
+    
+    .detalle-container {
+        padding: 20px;
+        margin: 10px;
+    }
+    
+    .campo {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .etiqueta {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+    
+    .tabla-canciones {
+        font-size: 14px;
+    }
+    
+    .tabla-canciones th,
+    .tabla-canciones td {
+        padding: 8px;
+    }
+}
